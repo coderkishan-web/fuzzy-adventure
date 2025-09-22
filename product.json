@@ -1,0 +1,325 @@
+[
+  {
+    "id": "trip-001",
+    "title": "Ring Road Adventure - 7 Days",
+    "category": "Trip",
+    "destinationGroup": "Iceland",
+    "difficulty": "Moderate",
+    "duration": "7 Days",
+    "groupSize": "8-12 people",
+    "bestTime": "All Year",
+     "meetingaddress": "Harpa Concert Hall, Reykjavik, Iceland",
+  "meetingtime": "09:00 AM local time",
+    "highlights": [
+      "Ring Road Circuit Adventure",
+      "Northern Lights Viewing",
+      "Glacial Lagoons & Waterfalls",
+      "Black Sand Beaches",
+      "Geothermal Hot Springs",
+      "Diamond Beach Experience"
+    ],
+    "dates": ["Mar 15-21, 2025", "Apr 12-18, 2025", "May 20-26, 2025"],
+    "rating": 4.8,
+    "reviews": "120+ reviews",
+    "location": "Reykjavik, Iceland",
+    "price": 1235,
+    "images": {
+      "hero": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4",
+      "gallery": [
+        "https://images.unsplash.com/photo-1531366936337-7c912a4589a7",
+        "https://images.unsplash.com/photo-1578662996442-48f60103fc96",
+        "https://images.unsplash.com/photo-1469474968028-56623f02e42e",
+        "https://images.unsplash.com/photo-1506197603052-3cc9c3a201bd"
+      ]
+    },
+    "days": [
+      {
+        "title": "Arrival & Orientation",
+        "image": "https://images.unsplash.com/photo-1506197603052-3cc9c3a201bd",
+        "tags": ["🏔️ Nature", "High Altitude"]
+      },
+      {
+        "title": "Glacier Exploration",
+        "image": "https://images.unsplash.com/photo-1469474968028-56623f02e42e",
+        "tags": ["🌿 Nature", "Scenic Views"]
+      }
+    ],
+    "content": {
+      "highlights": "The ring road is the most economical way to experience all of Iceland in just one week...",
+      "startingPoints": [
+        "Available pick up from central locations",
+        "Flexible meeting points across the city",
+        "Easy access via public transportation"
+      ],
+      "trekDay": "Glacier hikes, waterfalls, and northern lights viewing make this a bucket-list experience."
+    }
+  },
+  {
+    "id": "trek-002",
+    "title": "Everest Base Camp Trek - 14 Days",
+    "category": "Trek",
+    "destinationGroup": "Nepal",
+    "difficulty": "Challenging",
+    "duration": "14 Days",
+    "groupSize": "6-10 people",
+       "meetingaddress": "Harpa Concert Hall, Reykjavik, Iceland",
+  "meetingtime": "09:00 AM local time",
+    "bestTime": "Mar-May & Sep-Nov",
+    "highlights": [
+      "Scenic flight to Lukla",
+      "Namche Bazaar visit",
+      "Tengboche Monastery",
+      "Everest Base Camp",
+      "Kala Patthar sunrise view"
+    ],
+    "dates": ["Apr 5-18, 2025", "Oct 10-23, 2025", "Nov 2-15, 2025"],
+    "rating": 4.9,
+    "reviews": "300+ reviews",
+    "location": "Solukhumbu, Nepal",
+    "price": 1850,
+    "images": {
+      "hero": "https://images.unsplash.com/photo-1521295121783-8a321d551ad2",
+      "gallery": [
+        "https://images.unsplash.com/photo-1523413651479-597eb2da0ad6",
+        "https://images.unsplash.com/photo-1549887534-1f6c8f2a9b1c",
+        "https://images.unsplash.com/photo-1603575448366-5cc7b9cf57a5",
+        "https://images.unsplash.com/photo-1509644851467-6a0e7c1f0f4c"
+      ]
+    },
+    "days": [
+      {
+        "title": "Kathmandu Arrival",
+        "image": "https://images.unsplash.com/photo-1549887534-1f6c8f2a9b1c",
+        "tags": ["🏔️ Trekking", "Culture"]
+      },
+      {
+        "title": "Namche Bazaar Acclimatization",
+        "image": "https://images.unsplash.com/photo-1603575448366-5cc7b9cf57a5",
+        "tags": ["🌿 Rest", "Altitude"]
+      }
+    ],
+    "content": {
+      "highlights": "The Everest Base Camp trek is one of the world’s most iconic adventures, through Sherpa villages and towering peaks...",
+      "startingPoints": [
+        "Flight from Kathmandu to Lukla",
+        "Trek starts from Lukla airstrip",
+        "Guided support from Sherpa experts"
+      ],
+      "trekDay": "Reaching Everest Base Camp and sunrise at Kala Patthar are unforgettable moments."
+    }
+  },
+  {
+    "id": "trek-003",
+    "title": "Inca Trail to Machu Picchu - 4 Days",
+    "category": "Trek",
+    "destinationGroup": "Peru",
+    "difficulty": "Moderate",
+    "duration": "4 Days",
+       "meetingaddress": "Harpa Concert Hall, Reykjavik, Iceland",
+  "meetingtime": "09:00 AM local time",
+    "groupSize": "10-16 people",
+    "bestTime": "Apr-Oct",
+    "highlights": [
+      "Sacred Valley exploration",
+      "Cloud forests",
+      "Inca ruins",
+      "Sun Gate entry",
+      "Machu Picchu finale"
+    ],
+    "dates": ["May 2-5, 2025", "Jun 14-17, 2025", "Jul 20-23, 2025"],
+    "rating": 4.7,
+    "reviews": "500+ reviews",
+    "location": "Cusco, Peru",
+    "price": 980,
+    "images": {
+      "hero": "https://images.unsplash.com/photo-1588196749597-9ff075ee6b5b",
+      "gallery": [
+        "https://images.unsplash.com/photo-1526772662000-3f88f10405ff",
+        "https://images.unsplash.com/photo-1549887534-1f6c8f2a9b1c",
+        "https://images.unsplash.com/photo-1603575448366-5cc7b9cf57a5",
+        "https://images.unsplash.com/photo-1509644851467-6a0e7c1f0f4c"
+      ]
+    },
+    "days": [
+      {
+        "title": "Sacred Valley & First Camp",
+        "image": "https://images.unsplash.com/photo-1526772662000-3f88f10405ff",
+        "tags": ["🏔️ Mountains", "Culture"]
+      },
+      {
+        "title": "Sun Gate Arrival",
+        "image": "https://images.unsplash.com/photo-1588196749597-9ff075ee6b5b",
+        "tags": ["🌿 Scenic Views", "History"]
+      }
+    ],
+    "content": {
+      "highlights": "The Inca Trail is a once-in-a-lifetime trek through forests, ruins, and breathtaking landscapes...",
+      "startingPoints": [
+        "Pick-up from Cusco hotels",
+        "Transport to Sacred Valley",
+        "Permits arranged in advance"
+      ],
+      "trekDay": "Arriving at Machu Picchu via the Sun Gate at sunrise is the ultimate highlight."
+    }
+  },
+  {
+    "id": "trek-004",
+    "title": "Kilimanjaro Summit Trek - 8 Days",
+    "category": "Trek",
+    "destinationGroup": "Tanzania",
+    "difficulty": "Challenging",
+    "duration": "8 Days",
+       "meetingaddress": "Harpa Concert Hall, Reykjavik, Iceland",
+  "meetingtime": "09:00 AM local time",
+    "groupSize": "6-12 people",
+    "bestTime": "Jan-Mar & Jun-Oct",
+    "highlights": [
+      "Machame Route trek",
+      "Shira Plateau",
+      "Barranco Wall climb",
+      "Stella Point summit",
+      "Uhuru Peak at 5,895m"
+    ],
+    "dates": ["Jan 10-17, 2025", "Jul 5-12, 2025", "Sep 1-8, 2025"],
+    "rating": 4.9,
+    "reviews": "220+ reviews",
+    "location": "Kilimanjaro, Tanzania",
+    "price": 2100,
+    "images": {
+      "hero": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee",
+      "gallery": [
+        "https://images.unsplash.com/photo-1526336024174-e58f5cdd8e13",
+        "https://images.unsplash.com/photo-1509644851467-6a0e7c1f0f4c",
+        "https://images.unsplash.com/photo-1549887534-1f6c8f2a9b1c",
+        "https://images.unsplash.com/photo-1603575448366-5cc7b9cf57a5"
+      ]
+    },
+    "days": [
+      {
+        "title": "Machame Gate to Camp",
+        "image": "https://images.unsplash.com/photo-1526336024174-e58f5cdd8e13",
+        "tags": ["🏔️ Hiking", "Nature"]
+      },
+      {
+        "title": "Summit Push to Uhuru Peak",
+        "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee",
+        "tags": ["🌄 Sunrise", "Adventure"]
+      }
+    ],
+    "content": {
+      "highlights": "The Kilimanjaro summit trek via the Machame route is one of the most scenic climbs in the world...",
+      "startingPoints": [
+        "Start at Machame Gate",
+        "Guided trek with porters",
+        "Full camping experience"
+      ],
+      "trekDay": "Reaching Uhuru Peak at sunrise after the summit push is the defining moment of this trek."
+    }
+  },
+  {
+    "id": "trip-005",
+    "title": "Patagonia Explorer - 10 Days",
+    "category": "Trip",
+    "destinationGroup": "Argentina & Chile",
+    "difficulty": "Moderate",
+    "duration": "10 Days",
+       "meetingaddress": "Harpa Concert Hall, Reykjavik, Iceland",
+  "meetingtime": "09:00 AM local time",
+    "groupSize": "8-14 people",
+    "bestTime": "Oct-Apr",
+    "highlights": [
+      "Torres del Paine hikes",
+      "Perito Moreno Glacier",
+      "Fitz Roy Range",
+      "Patagonian wildlife spotting"
+    ],
+    "dates": ["Oct 10-19, 2025", "Dec 1-10, 2025", "Feb 15-24, 2026"],
+    "rating": 4.8,
+    "reviews": "180+ reviews",
+    "location": "Patagonia, Argentina & Chile",
+    "price": 2450,
+    "images": {
+      "hero": "https://images.unsplash.com/photo-1549887534-1f6c8f2a9b1c",
+      "gallery": [
+        "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429",
+        "https://images.unsplash.com/photo-1509644851467-6a0e7c1f0f4c",
+        "https://images.unsplash.com/photo-1523413651479-597eb2da0ad6",
+        "https://images.unsplash.com/photo-1603575448366-5cc7b9cf57a5"
+      ]
+    },
+    "days": [
+      {
+        "title": "Buenos Aires Arrival",
+        "image": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429",
+        "tags": ["🌍 City", "Culture"]
+      },
+      {
+        "title": "Torres del Paine Hike",
+        "image": "https://images.unsplash.com/photo-1523413651479-597eb2da0ad6",
+        "tags": ["🏔️ Trekking", "Adventure"]
+      }
+    ],
+    "content": {
+      "highlights": "Patagonia is a vast wilderness of glaciers, mountains, and wildlife at the southern edge of South America...",
+      "startingPoints": [
+        "Start in Buenos Aires or Santiago",
+        "Flights arranged to Patagonia",
+        "Guided treks included"
+      ],
+      "trekDay": "Explore glaciers, lakes, and towering granite peaks in Torres del Paine and Fitz Roy."
+    }
+  },
+  {
+    "id": "trip-006",
+    "title": "Swiss Alps Hiking & Culture - 6 Days",
+    "category": "Trip",
+    "destinationGroup": "Switzerland",
+    "difficulty": "Easy to Moderate",
+    "duration": "6 Days",
+       "meetingaddress": "Harpa Concert Hall, Reykjavik, Iceland",
+  "meetingtime": "09:00 AM local time",
+    "groupSize": "6-12 people",
+    "bestTime": "Jun-Sep",
+    "highlights": [
+      "Scenic train rides",
+      "Matterhorn views",
+      "Lauterbrunnen Valley hikes",
+      "Swiss chocolate & cheese experience"
+    ],
+    "dates": ["Jun 10-15, 2025", "Jul 20-25, 2025", "Aug 15-20, 2025"],
+    "rating": 4.7,
+    "reviews": "95+ reviews",
+    "location": "Zurich, Switzerland",
+    "price": 1450,
+    "images": {
+      "hero": "https://images.unsplash.com/photo-1509644851467-6a0e7c1f0f4c",
+      "gallery": [
+        "https://images.unsplash.com/photo-1603575448366-5cc7b9cf57a5",
+        "https://images.unsplash.com/photo-1523413651479-597eb2da0ad6",
+        "https://images.unsplash.com/photo-1549887534-1f6c8f2a9b1c",
+        "https://images.unsplash.com/photo-1506197603052-3cc9c3a201bd"
+      ]
+    },
+    "days": [
+      {
+        "title": "Zurich Arrival",
+        "image": "https://images.unsplash.com/photo-1603575448366-5cc7b9cf57a5",
+        "tags": ["🌍 City", "Culture"]
+      },
+      {
+        "title": "Matterhorn Excursion",
+        "image": "https://images.unsplash.com/photo-1523413651479-597eb2da0ad6",
+        "tags": ["🏔️ Mountains", "Scenic Views"]
+      }
+    ],
+    "content": {
+      "highlights": "The Swiss Alps combine world-class hiking with rich cultural experiences in charming alpine towns...",
+      "startingPoints": [
+        "Start from Zurich or Geneva",
+        "Scenic train passes included",
+        "Local guides for cultural tours"
+      ],
+      "trekDay": "From Lauterbrunnen waterfalls to the Matterhorn’s dramatic peaks, every day is unforgettable."
+    }
+  }
+]

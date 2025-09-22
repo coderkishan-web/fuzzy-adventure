@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discover Backpackers Community</title>
+   <link rel="stylesheet" href="output.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/8.4.7/swiper-bundle.min.css">
+ <script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/8.4.7/swiper-bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" /></head>
+<body class="overflow-x-hidden">
+    <!-- Navigation -->
+    <nav class="fixed top-0  left-0 right-0 z-50 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl text-white mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4 md:py-6">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <span class=" text-2xl md:text-3xl font-light tracking-widest"> Trackers</span>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center space-x-8 lg:space-x-12">
+                    
+                    <button class=" hover:text-gray-300 transition-colors">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                        </svg>
+                    </button>
+                    <a href="tel:+919307060178" class=" hover:text-gray-300 transition-colors text-sm">+91 9307060178</a>
+                    <a href="index.html" class=" hover:text-gray-300 transition-colors text-sm">Home</a>
+                    <a href="about.html" class=" hover:text-gray-300 transition-colors text-sm">About</a>
+                    <a href="tripdestinations.html" class=" hover:text-gray-300 transition-colors text-sm">All Destinations</a>
+                    <a href="contact.html" class=" hover:text-gray-300 transition-colors text-sm">Contact</a>
+                    <button class="bg-black  px-6 py-2 rounded-full text-sm font-medium hover:bg-gray-800 transition-colors">
+                        Explore Now
+                    </button>
+                </div>
+
+                <!-- Mobile menu button -->
+                <button class="md:hidden " id="mobile-menu-btn">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="md:hidden mobile-menu fixed top-0 right-0 h-full w-80 bg-black bg-opacity-95 backdrop-blur-lg" id="mobile-menu">
+            <div class="p-6">
+                <button class="text-white mb-8" id="close-menu">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                    </svg>
+                </button>
+                <div class="space-y-6">
+                   
+                    <div class="relative">
+                        <input type="text" placeholder="Search..." class="w-full bg-transparent text-white placeholder-gray-300 border border-gray-600 rounded p-3 pr-12 focus:outline-none">
+                        <button class="absolute right-3 top-1/2 transform -translate-y-1/2 text-white hover:text-gray-300 transition-colors">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                            </svg>
+                        </button>
+                    </div>
+                    <a href="tel:+919307060178" class="block text-white text-lg">+91 9307060178</a>
+                    <a href="index.html" class="block text-white text-lg">Home</a>
+                    <a href="about.html" class="block text-white text-lg">About</a>
+                    <a href="tripdestinations.html" class="block text-white text-lg">All Destinations</a>
+                    <a href="contact.html" class="block text-white text-lg">Contact</a>
+                    <button class="w-full bg-white text-black px-6 py-3 rounded-full font-medium hover:bg-gray-200 transition-colors mt-6">
+                        Explore Now
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+<!-- hero  -->
+    <div class="">
+     <section class="relative h-[50vh] min-h-[400px] bg-cover bg-center bg-no-repeat overflow-hidden "   style="background-image: url('assets/Pictures/desthero.jpg');">
+                    
+                    
+                    
+                    <img src="assets/Pictures/Vector.png" alt="" class="absolute -bottom-1 left-0 w-full z-20">
+
+             <img id="trip-hero" class="w-full h-full object-cover z-10" alt="Trip Hero" />
+        <!-- Dark Overlay -->
+        <div class="absolute inset-0 bg-black/20"></div>
+        
+        <!-- Content Container -->
+        <div class="  h-full flex flex-col justify-end items-left px-28 py-12 z-20">
+    <div class="absolute inset-0 bg-black/40 flex flex-col items-center gap-3 justify-center">
+      <h1  class=" trip-title text-white text-3xl md:text-5xl font-bold"></h1>
+      <!-- Breadcrumb Navigation -->
+      <nav class="flex items-center space-x-3 text-base md:text-lg ">
+          <a href="index.html" class="text-white hover:text-blue-400 transition-colors duration-300 font-medium">
+              Home
+          </a>
+          <span class="text-green-400 text-xl font-bold">/</span>
+          <span class="text-green-400 font-semibold"> destinations</span>
+      </nav>
+    </div>
+            
+            
+        </div>
+        
+    </section>
+   </div>
+  
+<!-- Trip Overview -->
+<section class="max-w-7xl mx-auto px-4 py-10">
+  <div class="grid lg:grid-cols-3 gap-8">
+    <!-- Left -->
+    <div class="lg:col-span-2">
+      <h2 class="text-2xl font-semibold mb-6">Trip Overview</h2>
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-6 mb-6 text-gray-700">
+
+
+       
+          <div class="flex items-center space-x-2">
+                        <div class="w-5 h-5 text-orange-500">
+                                <svg fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="text-xs text-gray-500 uppercase tracking-wide">Difficulty</div>
+                                <div class="text-sm font-medium trip-difficulty" ></div>
+                            </div>
+                        </div>
+          <div class="flex items-center space-x-2">
+                            <div class="w-5 h-5 text-orange-500">
+                                <svg fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="text-xs text-gray-500 uppercase tracking-wide">Duration</div>
+                                <div class="text-sm font-medium trip-duration"></div>
+                            </div>
+                        </div>
+
+<div class="flex items-center space-x-2">
+                            <div class="w-5 h-5 text-orange-500">
+                                <svg fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M13 6a3 3 0 11-6 0 3 3 0 016 0zM18 8a2 2 0 11-4 0 2 2 0 014 0zM14 15a4 4 0 00-8 0v3h8v-3z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="text-xs text-gray-500 uppercase tracking-wide">Group Size</div>
+                                <div class="text-sm font-medium trip-groupSize" ></div>
+                            </div>
+                        </div>
+
+<div class="flex items-center space-x-2">
+                            <div class="w-5 h-5 text-orange-500">
+                                <svg fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="text-xs text-gray-500 uppercase tracking-wide">Best Time</div>
+                                <div class="text-sm font-medium" id="trip-bestTime"></div>
+                            </div>
+                        </div>
+
+      </div>
+
+      <ul class="mt-6 space-y-2 text-gray-700">
+        <li><strong>Location:</strong> <span id="trip-location"></span></li>
+        <li><strong>Price:</strong> $<span class="trip-price"></span> / person</li>
+        <li><strong>Rating:</strong> ⭐ <span class="ratingfortrek"></span> <span id="trip-reviews"></span></li>
+        <li> <span id="trip-type"></span></li>
+      </ul>
+    
+
+    <!-- Right -->
+ 
+      <h2 class="text-2xl font-semibold mb-6">Highlights</h2>
+      <ul id="trip-highlights" class="grid grid-cols-1 md:grid-cols-2 gap-2 text-sm text-gray-600">
+        <!-- dynamically injected highlights -->
+      </ul>
+    </div>
+
+      <!-- Right Section - Contact & Arrival Details -->
+                <div class="space-y-6">
+                    <!-- Contact Information -->
+                    <div class="bg-gray-50 rounded-lg p-4">
+                        <h3 class="font-semibold mb-3">Contact Us</h3>
+                        <div class="space-y-2 text-sm">
+                            <div class="flex items-center space-x-2">
+                                <svg class="w-4 h-4 text-gray-500" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"></path>
+                                </svg>
+                                <span>+1 (555) 123-4567</span>
+                            </div>
+                            <div class="flex items-center space-x-2">
+                                <svg class="w-4 h-4 text-gray-500" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"></path>
+                                    <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"></path>
+                                </svg>
+                                <span>info@trekadventure.com</span>
+                            </div>
+                            <div class="flex items-center space-x-2">
+                                <svg class="w-4 h-4 text-gray-500" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"></path>
+                                </svg>
+                                <span class=" trip-title"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Arrival Details -->
+                    <div class="bg-blue-50 rounded-lg p-4">
+                        <h3 class="font-semibold mb-3 text-blue-900">Arrival Details</h3>
+                        <div class="space-y-3 text-sm">
+                            <div>
+                                <div class="font-medium text-blue-800">Meeting Point</div>
+                                <div class="text-blue-700 meetingaddress"></div>
+                            </div>
+                            <div>
+                                <div class="font-medium text-blue-800">Meeting Time</div>
+                                <div class="text-blue-700 meetingtime"></div>
+                            </div>
+                            <div>
+                                <div class="font-medium text-blue-800">What to Look For</div>
+                                <div class="text-blue-700">Trek Adventure Guide</div>
+                                <div class="text-blue-600 text-xs">Blue jacket with company logo</div>
+                            </div>
+                            <div class="bg-blue-100 rounded p-2 mt-3">
+                                <div class="text-xs text-blue-800 font-medium">Important Note</div>
+                                <div class="text-xs text-blue-700">Please arrive 30 minutes before meeting time</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quick Stats -->
+                    <div class="bg-white border rounded-lg p-4">
+                        <h4 class="font-semibold mb-3">Quick Stats</h4>
+                        <div class="grid grid-cols-2 gap-4 text-sm">
+                            <div class="text-center">
+                                <div class="text-2xl font-bold text-blue-600 trip-groupSize"></div>
+                                <div class="text-gray-500 text-xs">Travelers</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-2xl font-bold text-green-600 ratingfortrek"></div>
+                                <div class="text-gray-500 text-xs">Rating</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+  </div>
+</section>
+<!--  -->
+  <div class="max-w-7xl mx-auto px-4 py-8">
+<div class="grid lg:grid-cols-3 gap-8">
+<!-- Dates -->
+<div class="lg:col-span-2 space-y-6">
+  <section class=" mx-auto px-4 py-10">
+  <h2 class="text-2xl font-semibold mb-6">Upcoming Dates</h2>
+  <div id="trip-dates" class="flex flex-wrap gap-3">
+    <!-- injected date buttons -->
+  </div>
+</section>
+
+<!-- Gallery -->
+
+<section class="relative mx-auto px-4 py-10">
+  <div class="relative h-96 rounded-2xl overflow-hidden">
+    <img id="trip-main-image"
+         src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=2070&q=80" 
+         alt="Main gallery image" 
+         class="w-full h-full object-cover">
+    <div class="image-overlay absolute inset-0"></div>
+    <div class="absolute bottom-4 left-4 bg-white bg-opacity-90 backdrop-blur-sm px-3 py-1 rounded-full text-sm font-medium trip-title">
+        📍
+    </div>
+  </div>
+
+  <h2 class="text-2xl font-semibold mb-6">Photo Gallery</h2>
+  <div id="trip-gallery" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
+    <!-- thumbnails injected here -->
+  </div>
+</section>
+
+
+<!-- Itinerary -->
+<section class=" mx-auto px-4 py-10">
+  <h2 class="text-2xl font-semibold mb-6">Itinerary</h2>
+  <div id="trip-days" class="space-y-4 gap-6">
+    <!-- injected day cards -->
+  </div>
+</section>
+
+<!-- Extra Content -->
+<section class="max-w-6xl mx-auto px-4 py-10">
+  <h2 class="text-2xl font-semibold mb-6">More About This Trek</h2>
+  <p id="trip-highlights-text" class="text-gray-700 mb-6"></p>
+
+  <h3 class="text-xl font-semibold mb-3">Starting Points</h3>
+  <ul id="trip-startingPoints" class="list-disc pl-6 mb-6 text-gray-700"></ul>
+
+  <h3 class="text-xl font-semibold mb-3">Trek Day</h3>
+  <p id="trip-trekDay" class="text-gray-700"></p>
+</section>
+</div>
+ <!-- Sidebar -->
+            <div class="space-y-6">
+                <!-- Booking Card -->
+                <div class="bg-white rounded-2xl p-6 shadow-custom ">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="flex items-center space-x-2">
+                            <span class="star-rating text-sm">★★★★★</span>
+                            <span class="text-sm text-gray-600 "><p class="ratingfortrek"> () </p></span>
+                        </div>
+                        <div class="text-right">
+                            <div class="text-2xl font-bold trip-price"></div>
+                            <div class="text-sm text-gray-500">per person</div>
+                        </div>
+                    </div>
+                    
+                    <button class="w-full price-tag text-white py-4 rounded-xl font-semibold mb-4 hover:shadow-lg transition-shadow">
+                        Book Your Adventure
+                    </button>
+                    
+                    <div class="space-y-3 text-sm">
+                        <div class="flex justify-between">
+                            <span class="text-gray-600">Duration:</span>
+                            <span class="font-medium trip-duration"></span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-gray-600">Group Size:</span>
+                            <span class="font-medium trip-groupSize"></span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-gray-600">Difficulty:</span>
+                            <span class="font-medium trip-difficulty"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- What's Included -->
+                <div class="bg-white rounded-2xl p-6 shadow-custom">
+                    <h3 class="font-semibold mb-4">What's Included</h3>
+                    <div class="space-y-2 text-sm">
+                        <div class="flex items-center space-x-2">
+                            <span class="text-green-500">✓</span>
+                            <span>Professional guide</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <span class="text-green-500">✓</span>
+                            <span>All camping equipment</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <span class="text-green-500">✓</span>
+                            <span>Meals as specified</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <span class="text-green-500">✓</span>
+                            <span>Transportation</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <span class="text-red-500">✗</span>
+                            <span>International flights</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <span class="text-red-500">✗</span>
+                            <span>Personal expenses</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Card -->
+                <div class="bg-white rounded-2xl p-6 shadow-custom">
+                    <h3 class="font-semibold mb-4">Need Help?</h3>
+                    <p class="text-sm text-gray-600 mb-4">
+                        Our travel experts are here to help you plan the perfect adventure.
+                    </p>
+                    <button class="w-full border-2 border-blue-600 text-blue-600 py-3 rounded-xl font-semibold hover:bg-blue-50 transition-colors">
+                        Contact Us
+                    </button>
+                </div>
+            </div>
+
+</div>
+
+
+</div>
+
+
+
+<section class="max-w-7xl mx-auto px-4 py-8">
+  <div class="bg-white border border-gray-200 rounded-lg p-6 shadow-sm">
+    <!-- Section Title -->
+    <h2 class="text-lg font-medium text-gray-900 mb-6">What's inside the package?</h2>
+    
+    <!-- Divider -->
+    <hr class="border-gray-300 mb-6">
+    
+    <!-- Columns -->
+    <div class="grid md:grid-cols-2 gap-6">
+      <!-- Inclusions -->
+      <div>
+        <h3 class="text-md font-semibold text-gray-800 mb-4">Inclusions</h3>
+        <ul class="space-y-3 text-gray-700">
+          <li class="flex items-start">
+            <span class="text-green-500 mt-1 mr-2">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 00-1.414 0L9 11.586 6.707 9.293a1 1 0 10-1.414 1.414l3 3a1 1 0 001.414 0l7-7a1 1 0 000-1.414z" clip-rule="evenodd" />
+              </svg>
+            </span>
+            Travel from Mumbai & Pune by Private Bus/Cab
+          </li>
+          <li class="flex items-start">
+            <span class="text-green-500 mt-1 mr-2">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 00-1.414 0L9 11.586 6.707 9.293a1 1 0 10-1.414 1.414l3 3a1 1 0 001.414 0l7-7a1 1 0 000-1.414z" clip-rule="evenodd" />
+              </svg>
+            </span>
+            Breakfast & Tea
+          </li>
+          <li class="flex items-start">
+            <span class="text-green-500 mt-1 mr-2">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 00-1.414 0L9 11.586 6.707 9.293a1 1 0 10-1.414 1.414l3 3a1 1 0 001.414 0l7-7a1 1 0 000-1.414z" clip-rule="evenodd" />
+              </svg>
+            </span>
+            Lunch (Veg Thali)
+          </li>
+          <li class="flex items-start">
+            <span class="text-green-500 mt-1 mr-2">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 00-1.414 0L9 11.586 6.707 9.293a1 1 0 10-1.414 1.414l3 3a1 1 0 001.414 0l7-7a1 1 0 000-1.414z" clip-rule="evenodd" />
+              </svg>
+            </span>
+            Guide Charges
+          </li>
+          <li class="flex items-start">
+            <span class="text-green-500 mt-1 mr-2">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 00-1.414 0L9 11.586 6.707 9.293a1 1 0 10-1.414 1.414l3 3a1 1 0 001.414 0l7-7a1 1 0 000-1.414z" clip-rule="evenodd" />
+              </svg>
+            </span>
+            Entry Charges
+          </li>
+          <li class="flex items-start">
+            <span class="text-green-500 mt-1 mr-2">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 00-1.414 0L9 11.586 6.707 9.293a1 1 0 10-1.414 1.414l3 3a1 1 0 001.414 0l7-7a1 1 0 000-1.414z" clip-rule="evenodd" />
+              </svg>
+            </span>
+            Expertise Charges
+          </li>
+          <li class="flex items-start">
+            <span class="text-green-500 mt-1 mr-2">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 00-1.414 0L9 11.586 6.707 9.293a1 1 0 10-1.414 1.414l3 3a1 1 0 001.414 0l7-7a1 1 0 000-1.414z" clip-rule="evenodd" />
+              </svg>
+            </span>
+            First Aid Charges
+          </li>
+        </ul>
+      </div>
+
+      <!-- Exclusions -->
+      <div>
+        <h3 class="text-md font-semibold text-gray-800 mb-4">Exclusions</h3>
+        <ul class="space-y-3 text-gray-700">
+          <li class="flex items-start">
+            <span class="text-red-500 mt-1 mr-2">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd" d="M10 8.586L4.293 2.879a1 1 0 10-1.414 1.414L8.586 10l-5.707 5.707a1 1 0 001.414 1.414L10 11.414l5.707 5.707a1 1 0 001.414-1.414L11.414 10l5.707-5.707a1 1 0 00-1.414-1.414L10 8.586z" clip-rule="evenodd"/>
+              </svg>
+            </span>
+            Travel till pickup points
+          </li>
+          <li class="flex items-start">
+            <span class="text-red-500 mt-1 mr-2">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd" d="M10 8.586L4.293 2.879a1 1 0 10-1.414 1.414L8.586 10l-5.707 5.707a1 1 0 001.414 1.414L10 11.414l5.707 5.707a1 1 0 001.414-1.414L11.414 10l5.707-5.707a1 1 0 00-1.414-1.414L10 8.586z" clip-rule="evenodd"/>
+              </svg>
+            </span>
+            Any medical / Emergency evacuations if required
+          </li>
+          <li class="flex items-start">
+            <span class="text-red-500 mt-1 mr-2">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd" d="M10 8.586L4.293 2.879a1 1 0 10-1.414 1.414L8.586 10l-5.707 5.707a1 1 0 001.414 1.414L10 11.414l5.707 5.707a1 1 0 001.414-1.414L11.414 10l5.707-5.707a1 1 0 00-1.414-1.414L10 8.586z" clip-rule="evenodd"/>
+              </svg>
+            </span>
+            Any kind of Insurance
+          </li>
+          <li class="flex items-start">
+            <span class="text-red-500 mt-1 mr-2">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd" d="M10 8.586L4.293 2.879a1 1 0 10-1.414 1.414L8.586 10l-5.707 5.707a1 1 0 001.414 1.414L10 11.414l5.707 5.707a1 1 0 001.414-1.414L11.414 10l5.707-5.707a1 1 0 00-1.414-1.414L10 8.586z" clip-rule="evenodd"/>
+              </svg>
+            </span>
+            Any kind of personal expense like Mineral water/lime water/Soft Drinks/ Extra snacks or meals that are not included in the inclusions, purchased for personal consumption
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+    <!-- Trip Destinations Section -->
+    <section class="py-16 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-blue-50 to-indigo-100 relative overflow-hidden">
+        <!-- Background Decorative Elements -->
+        <div class="absolute top-0 right-0 w-96 h-96 opacity-10">
+            <svg viewBox="0 0 200 200" class="w-full h-full">
+                <path d="M 0,100 Q 50,50 100,100 Q 150,150 200,100 L 200,200 L 0,200 Z" fill="currentColor" class="text-blue-300"/>
+            </svg>
+        </div>
+        
+        <div class="max-w-7xl mx-auto relative z-10">
+            <!-- Section Header -->
+            <div class="mb-12">
+                <h2 class="section-title text-4xl md:text-5xl font-semibold text-gray-900 mb-6">
+                    You Should Also Visit
+                </h2>
+                <p class="text-gray-600 max-w-2xl text-lg leading-relaxed">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+                    Suspendisse pretium, diam et rutrum quam, Aliquam erat volutpat. 
+                    Nam hendrerit finibus tempor.
+                </p>
+            </div>
+
+            <!-- Destinations Swiper -->
+            <div class="swiper destinations-swiper">
+                <div class="swiper-wrapper">
+                    <!-- Destinations will be dynamically loaded here -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+<!-- footer Section -->
+<section class="relative bg-[#ffffff] text-white mt-16">
+  <!-- Background Images -->
+  <img src="assets/Pictures/7 1.png" alt="" class="absolute left-0 bottom-0 ">
+  <img src="assets/Pictures/6 1.png" alt="" class="absolute right-0 bottom-0 ">
+  <footer class="relative px-6 md:px-16 lg:px-24 xl:px-32 py-20  text-black">
+
+    <div class="grid grid-cols-1 md:grid-cols-6 gap-10  ">
+      <!-- Logo & Text -->
+      <div class="space-y-4 md:col-span-1 lg:col-span-2">
+        <div class="flex items-center space-x-2">
+          <!-- <img src="assets/footerlogo.png" alt="bagpack Logo" class="h-14 md:h-20 w-auto"> -->
+                    <span class=" text-2xl md:text-3xl font-light tracking-widest"> Trackers</span>
+
+        </div>
+        <p class="text-sm leading-relaxed text-gray-400 max-w-xs">
+          Copyright All rights reserved.
+        </p>
+      </div>
+
+      <!-- Menu -->
+      <div>
+        <h3 class="font-semibold mb-4">Menu</h3>
+        <ul class="space-y-2 text-sm ">
+          <li><a href="blog.html" class="hover:text-gray-400">Home</a></li>
+          <li><a href="contact.html" class="hover:text-gray-400">Explore</a></li>
+          <li><a href="about.html" class="hover:text-gray-400">Travel</a></li>
+          <li><a href="products.html" class="hover:text-gray-400">Blog</a></li>
+          <li><a href="contact.html" class="hover:text-gray-400">Pricing</a></li>
+        </ul>
+      </div>
+
+      <!-- Information -->
+      <div>
+        <h3 class="font-semibold mb-4">Information</h3>
+       <ul class="space-y-2 text-sm ">
+          <li><a href="products.html" class="hover:text-gray-400">Destinations</a></li>
+          <li><a href="products.html" class="hover:text-gray-400">Support</a></li>
+          <li><a href="contact.html" class="hover:text-gray-400">Terms & Conditions</a></li>
+          <li><a href="contact.html" class="hover:text-gray-400">Privacy</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Info -->
+      <div>
+        <h3 class="font-semibold mb-4">Contact Info</h3>
+        <div class="space-y-2">
+          <div class="flex items-center space-x-3">
+            <i class="fa-solid fa-phone text-[#2580C6]"></i>
+            <span class="text-sm">+91 9976834534</span>
+          </div>
+          <div class="flex items-center space-x-3">
+            <i class="fa-solid fa-envelope text-[#2580C6]"></i>
+            <span class="text-sm">info@bagpackers.com</span>
+          </div>
+          <div class="flex items-center space-x-3">
+            <i class="fa-solid fa-location-dot text-[#2580C6]"></i>
+            <span class="text-sm">Mumbai</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Social Icons -->
+      <div>
+        <h3 class="font-semibold mb-4">Follow Us On</h3>
+       <div class="flex space-x-6 text-lg">
+          <a href="#" class="hover:text-[#2580C6]"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="hover:text-[#2580C6]"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="hover:text-[#2580C6]"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" class="hover:text-[#2580C6]"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</section>
+
+<script src="script.js"></script>
+<script src="product.js"></script>
+<script src="single.js"></script>
+</body>
+</html>

@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discover Backpackers Community</title>
+   <link rel="stylesheet" href="output.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/8.4.7/swiper-bundle.min.css">
+ <script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/8.4.7/swiper-bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" /></head>
+<body class="overflow-x-hidden">
+    <!-- Navigation -->
+    <nav class="fixed top-0  left-0 right-0 z-50 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl text-white mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4 md:py-6">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <span class=" text-2xl md:text-3xl font-light tracking-widest"> Trackers</span>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center space-x-8 lg:space-x-12">
+                    
+                    <button class=" hover:text-gray-300 transition-colors">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                        </svg>
+                    </button>
+                    <a href="tel:+919307060178" class=" hover:text-gray-300 transition-colors text-sm">+91 9307060178</a>
+                    <a href="index.html" class=" hover:text-gray-300 transition-colors text-sm">Home</a>
+                    <a href="about.html" class=" hover:text-gray-300 transition-colors text-sm">About</a>
+                    <a href="tripdestinations.html" class=" hover:text-gray-300 transition-colors text-sm">All Destinations</a>
+                    <a href="contact.html" class=" hover:text-gray-300 transition-colors text-sm">Contact</a>
+                    <button class="bg-black  px-6 py-2 rounded-full text-sm font-medium hover:bg-gray-800 transition-colors">
+                        Explore Now
+                    </button>
+                </div>
+
+                <!-- Mobile menu button -->
+                <button class="md:hidden " id="mobile-menu-btn">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="md:hidden mobile-menu fixed top-0 right-0 h-full w-80 bg-black bg-opacity-95 backdrop-blur-lg" id="mobile-menu">
+            <div class="p-6">
+                <button class="text-white mb-8" id="close-menu">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                    </svg>
+                </button>
+                <div class="space-y-6">
+                   
+                    <div class="relative">
+                        <input type="text" placeholder="Search..." class="w-full bg-transparent text-white placeholder-gray-300 border border-gray-600 rounded p-3 pr-12 focus:outline-none">
+                        <button class="absolute right-3 top-1/2 transform -translate-y-1/2 text-white hover:text-gray-300 transition-colors">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                            </svg>
+                        </button>
+                    </div>
+                    <a href="tel:+919307060178" class="block text-white text-lg">+91 9307060178</a>
+                    <a href="index.html" class="block text-white text-lg">Home</a>
+                    <a href="about.html" class="block text-white text-lg">About</a>
+                    <a href="tripdestinations.html" class="block text-white text-lg">All Destinations</a>
+                    <a href="contact.html" class="block text-white text-lg">Contact</a>
+                    <button class="w-full bg-white text-black px-6 py-3 rounded-full font-medium hover:bg-gray-200 transition-colors mt-6">
+                        Explore Now
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="">
+      <section class="relative h-[50vh] min-h-[400px] bg-cover bg-center bg-no-repeat overflow-hidden " 
+             style="background-image: url('assets/Pictures/contacthero.jpg');">
+
+                       <img src="assets/Pictures/Vector.png" alt="" class="absolute -bottom-1 left-0 w-full z-10">
+
+        <!-- Dark Overlay -->
+        <div class="absolute inset-0 bg-black/20"></div>
+        
+        <!-- Content Container -->
+        <div class="relative z-10 h-full flex flex-col justify-end items-left px-28 py-12 ">
+            
+            <!-- Main Heading -->
+            <h1 class="text-2xl md:text-4xl lg:text-6xl font-bold text-white mb-1 tracking-wide">
+                Contact Us
+            </h1>
+            
+            <!-- Breadcrumb Navigation -->
+            <nav class="flex items-center space-x-3 text-base md:text-lg z-20">
+                <a href="index.html" class="text-black hover:text-blue-400 transition-colors duration-300 font-medium">
+                    Home
+                </a>
+                <span class="text-green-400 text-xl font-bold">/</span>
+                <span class="text-green-400 font-semibold">Contact Us</span>
+            </nav>
+            
+        </div>
+        
+    </section>
+   </div>
+  <!-- TEAM SECTION -->
+  <section class="py-10 px-4 lg:px-8">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="mt-4 text-2xl sm:text-3xl font-bold">Meet Our Trek Experts & Guides</h2>
+      <h2 class="mt-1 text-base max-w-xl text-gray-600">
+        Our team is made up of passionate trekkers, certified guides, and local experts who ensure every journey is safe, memorable, and full of adventure.
+      </h2>
+    </div>
+
+    <!-- Swiper -->
+    <div class="mt-10 max-w-6xl mx-auto py-2">
+      <div class="swiper mySwiper3">
+        <div class="swiper-wrapper">
+
+        
+
+          <!-- CARD 2 -->
+          <div class="swiper-slide">
+            <div class="bg-white rounded-xl overflow-hidden card-shadow">
+              <img src="assets/Pictures/cute-smiling-young-man-with-bristle-looking-satisfied 1.png" class="w-full h-auto object-cover rounded-full" alt="Amit Verma" />
+              <div class="p-4 text-center">
+                <h3 class="font-semibold text-base">Amit Verma</h3>
+                <p class="text-gray-600 text-xs">Wildlife & Nature Expert</p>
+                <p class="text-gray-600 text-xs">
+                  Amit is a certified naturalist and wildlife photographer, known for his deep knowledge of flora and fauna along India’s trekking routes.
+                </p>
+                <div class="flex space-x-3 text-lg text-black mt-1">
+                  <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                  <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                  <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                  <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- CARD 3 -->
+          <div class="swiper-slide">
+            <div class="bg-white rounded-xl overflow-hidden card-shadow">
+              <img src="assets/Pictures/lovely-satisfied-freckled-female-with-crisp-hair-has-gentle-smile-dressed-striped-black-white-shirt-rejoices-positive-moments-life-isolated-wall-people-emotions 2.png" class="w-full h-auto object-cover rounded-full" alt="Sonam Dorjee" />
+              <div class="p-4 text-center">
+                <h3 class="font-semibold text-base">Sonam Dorjee</h3>
+                <p class="text-gray-600 text-xs">Local Mountain Guide</p>
+                <p class="text-gray-600 text-xs">
+                  Born and raised in Ladakh, Sonam brings authentic local insights and ensures trekkers experience the culture and traditions of the region.
+                </p>
+                <div class="flex space-x-3 text-lg text-black mt-1">
+                  <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                  <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                  <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                  <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- CARD 4 -->
+          <div class="swiper-slide">
+            <div class="bg-white rounded-xl overflow-hidden card-shadow">
+              <img src="assets/Pictures/img.png" class="w-full h-auto object-cover rounded-full" alt="Meera Joshi" />
+              <div class="p-4 text-center">
+                <h3 class="font-semibold text-base">Meera Joshi</h3>
+                <p class="text-gray-600 text-xs">Adventure Coordinator</p>
+                <p class="text-gray-600 text-xs">
+                  Meera organizes logistics and safety for all treks, and is an expert in emergency response and first aid for outdoor activities.
+                </p>
+                <div class="flex space-x-3 text-lg text-black mt-1">
+                  <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                  <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                  <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                  <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- CARD 5 -->
+          <div class="swiper-slide">
+            <div class="bg-white rounded-xl overflow-hidden card-shadow">
+              <img src="assets/Pictures/handsome-young-man-with-new-stylish-haircut 2.png" class="w-full h-auto object-cover rounded-full" alt="Rahul Singh" />
+              <div class="p-4 text-center">
+                <h3 class="font-semibold text-base">Rahul Singh</h3>
+                <p class="text-gray-600 text-xs">Trek Nutritionist</p>
+                <p class="text-gray-600 text-xs">
+                  Rahul plans healthy meals and hydration strategies for long treks, ensuring every participant stays energized and safe.
+                </p>
+                <div class="flex space-x-3 text-lg text-black mt-1">
+                  <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                  <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                  <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                  <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- CARD 6 -->
+          <div class="swiper-slide">
+            <div class="bg-white rounded-xl overflow-hidden card-shadow">
+              <img src="assets/Pictures/expressive-pretty-woman-posing 2.png" class="w-full h-auto object-cover rounded-full" alt="Anjali Patel" />
+              <div class="p-4 text-center">
+                <h3 class="font-semibold text-base">Anjali Patel</h3>
+                <p class="text-gray-600 text-xs">Eco-Trek Specialist</p>
+                <p class="text-gray-600 text-xs">
+                  Anjali advocates for sustainable trekking and leads eco-friendly initiatives, teaching trekkers how to minimize their environmental impact.
+                </p>
+                <div class="flex space-x-3 text-lg text-black mt-1">
+                  <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                  <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                  <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                  <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+ <!-- contact section  -->
+    <section class="relative  overflow-hidden">
+      <!-- Map Background -->
+      <div class="absolute inset-0">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d241316.22897705217!2d72.71412978757385!3d19.082806701257294!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c6306644edc1%3A0x5da4ed8f8d648c69!2sMumbai%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1757136565964!5m2!1sen!2sin" class="w-full h-[60vh] object-cover opacity-80" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    
+      <!-- Form Section -->
+      <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-24 mt-40" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400">
+        <div class="bg-[#ffffff] p-10 rounded-xl shadow-lg">
+          <h2 class="text-3xl sm:text-4xl font-bold mb-10 text-black">
+            Get In<span class="text-blue-900"> Touch</span> 
+          </h2>
+    
+           <form action="form-handler.php" method="POST" class="grid grid-cols-1 md:grid-cols-2 gap-8">
+  <!-- First Name -->
+  <div>
+    <label class="block text-sm font-semibold text-gray-400 mb-2">First Name:</label>
+    <input type="text" name="first_name" placeholder="First Name" class="w-full bg-transparent border-b border-gray-600 py-3 placeholder-gray-400 focus:outline-none focus:border-yellow-400" />
+  </div>
+
+
+  <!-- Email -->
+  <div>
+    <label class="block text-sm font-semibold text-gray-400 mb-2">Email:</label>
+    <input type="email" name="email" placeholder="Enter your email" class="w-full bg-transparent border-b border-gray-600 py-3 placeholder-gray-400 focus:outline-none focus:border-yellow-400" />
+  </div>
+
+    <!-- Phone Number -->
+    <div>
+    <label class="block text-sm font-semibold text-gray-400 mb-2">Phone Number:</label>
+    <input type="tel" name="phone" placeholder="Enter your phone number" class="w-full bg-transparent border-b border-gray-600 py-3 placeholder-gray-400 focus:outline-none focus:border-yellow-400" />
+  </div>
+
+ 
+
+  <!-- Subject -->
+  <div>
+    <label class="block text-sm font-semibold text-gray-400 mb-2">Subject:</label>
+    <input type="text" name="subject" placeholder="How can we help you?" class="w-full bg-transparent border-b border-gray-600 py-3 placeholder-gray-400 focus:outline-none focus:border-yellow-400" />
+  </div>
+
+  <!-- Message -->
+  <div class="md:col-span-2">
+    <label class="block text-sm font-semibold text-gray-400 mb-2">Message:</label>
+    <textarea name="message" rows="4" placeholder="Your message here..." class="w-full bg-transparent border-b border-gray-600 py-3 placeholder-gray-400 focus:outline-none focus:border-yellow-400 resize-none"></textarea>
+  </div>
+
+  <!-- Submit Button -->
+  <div class="w-full flex justify-end md:col-span-2">
+    <button type="submit" class="discover-btn transition-all duration-300 px-6 py-3 text-white font-semibold rounded inline-flex items-center gap-2">
+      Send Message
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M3 10l9-6 9 6-9 6-9-6z" />
+        <path stroke-linecap="round" stroke-linejoin="round" d="M3 14l9 6 9-6" />
+      </svg>
+    </button>
+  </div>
+</form>
+
+        </div>
+      </div>
+    </section>
+
+ 
+
+<!-- footer Section -->
+<section class="relative bg-[#ffffff] text-white mt-16">
+  <!-- Background Images -->
+  <img src="assets/Pictures/7 1.png" alt="" class="absolute left-0 bottom-0 ">
+  <img src="assets/Pictures/6 1.png" alt="" class="absolute right-0 bottom-0 ">
+  <footer class="relative px-6 md:px-16 lg:px-24 xl:px-32 py-20  text-black">
+
+    <div class="grid grid-cols-1 md:grid-cols-6 gap-10  ">
+      <!-- Logo & Text -->
+      <div class="space-y-4 md:col-span-1 lg:col-span-2">
+        <div class="flex items-center space-x-2">
+          <!-- <img src="assets/footerlogo.png" alt="bagpack Logo" class="h-14 md:h-20 w-auto"> -->
+                    <span class=" text-2xl md:text-3xl font-light tracking-widest"> Trackers</span>
+
+        </div>
+        <p class="text-sm leading-relaxed text-gray-400 max-w-xs">
+          Copyright All rights reserved.
+        </p>
+      </div>
+
+      <!-- Menu -->
+      <div>
+        <h3 class="font-semibold mb-4">Menu</h3>
+        <ul class="space-y-2 text-sm ">
+          <li><a href="blog.html" class="hover:text-gray-400">Home</a></li>
+          <li><a href="contact.html" class="hover:text-gray-400">Explore</a></li>
+          <li><a href="about.html" class="hover:text-gray-400">Travel</a></li>
+          <li><a href="products.html" class="hover:text-gray-400">Blog</a></li>
+          <li><a href="contact.html" class="hover:text-gray-400">Pricing</a></li>
+        </ul>
+      </div>
+
+      <!-- Information -->
+      <div>
+        <h3 class="font-semibold mb-4">Information</h3>
+       <ul class="space-y-2 text-sm ">
+          <li><a href="products.html" class="hover:text-gray-400">Destinations</a></li>
+          <li><a href="products.html" class="hover:text-gray-400">Support</a></li>
+          <li><a href="contact.html" class="hover:text-gray-400">Terms & Conditions</a></li>
+          <li><a href="contact.html" class="hover:text-gray-400">Privacy</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Info -->
+      <div>
+        <h3 class="font-semibold mb-4">Contact Info</h3>
+        <div class="space-y-2">
+          <div class="flex items-center space-x-3">
+            <i class="fa-solid fa-phone text-[#2580C6]"></i>
+            <span class="text-sm">+91 9976834534</span>
+          </div>
+          <div class="flex items-center space-x-3">
+            <i class="fa-solid fa-envelope text-[#2580C6]"></i>
+            <span class="text-sm">info@bagpackers.com</span>
+          </div>
+          <div class="flex items-center space-x-3">
+            <i class="fa-solid fa-location-dot text-[#2580C6]"></i>
+            <span class="text-sm">Mumbai</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Social Icons -->
+      <div>
+        <h3 class="font-semibold mb-4">Follow Us On</h3>
+       <div class="flex space-x-6 text-lg">
+          <a href="#" class="hover:text-[#2580C6]"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="hover:text-[#2580C6]"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="hover:text-[#2580C6]"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" class="hover:text-[#2580C6]"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</section>
+<script>
+    // team 
+ var swiper = new Swiper(".mySwiper3", {
+        slidesPerView: 3,   
+        spaceBetween: 24,
+        loop: true,
+        autoplay: {
+          delay: 2500,
+          disableOnInteraction: false,
+        },
+        breakpoints: {
+          320: { slidesPerView: 1 },
+          640: { slidesPerView: 2 },
+          1024: { slidesPerView: 3 },
+          1280: { slidesPerView: 4 },
+        },
+      });
+
+
+</script>
+<script src="script.js"></script>
+<script src="product.js"></script>
+</body>
+</html>
